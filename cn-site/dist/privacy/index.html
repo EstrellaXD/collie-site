@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="robots" content="index"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Collie 隐私政策</title><style>:root{--bg:#f6f7f5;--ink:#1c221e;--muted:#5f6963;--line:#dfe4e0;--accent:#2f6b4f}
+@media (prefers-color-scheme:dark){:root{--bg:#121714;--ink:#e3eae5;--muted:#9aa69f;--line:#2c3630;--accent:#7cc39c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px max(20px,env(safe-area-inset-left)) 64px}
+h1{font-size:1.8rem;margin:0 0 4px} h2{font-size:1.1rem;margin:28px 0 6px}
+.meta{color:var(--muted);font-size:.9rem} nav{display:flex;gap:16px;font-size:.9rem;margin-bottom:28px}
+a{color:var(--accent)} ul,ol{padding-left:1.3em} li{margin:4px 0}</style></head><body><main><nav><a href="/">Collie</a><a href="/support/">支持</a><a href="/privacy/">隐私政策</a></nav><h1>Collie 隐私政策</h1><p class="meta">适用于中国大陆 App Store 版 Collie · 最后更新：2026 年 12 月 11 日</p>
+<p>Collie 由 Estrella Pan 开发。Collie 没有账户，也没有自己的服务器，开发者不收集、不存储、也不接收你的任何个人信息。Collie 发给开发者的只有匿名的崩溃报告（见“崩溃报告”）。</p>
+<h2>Collie 会连接到哪里</h2><ul>
+<li><strong>你的电脑。</strong>Collie 通过加密的 SSH 连接你添加的电脑，读取并操作其上的 herdr 工作区。数据只在你的设备和你的电脑之间传输。添加电脑时，Collie 可以在你所在的本地网络中查找开着 SSH 的电脑，查找只在本地网络内进行。</li>
+<li><strong>iCloud。</strong>开启“与 iCloud 同步”后，主机和设置通过你自己的 iCloud 账户同步，密码和导入的密钥通过 iCloud 钥匙串同步。Collie 在 iPhone 上生成的密钥不会离开这台设备。这项功能默认关闭。</li>
+<li><strong>Apple 推送通知服务。</strong>安装 herdr-push 插件后，你的电脑直接通过 Apple 向你的设备发送通知，内容包括需要你处理的问题或权限请求、回复的摘要。设备令牌只保存在你的电脑上，不经过开发者的任何服务器。</li>
+<li><strong>App Store。</strong>购买通过 Apple 完成，Collie 只知道 Pro 是否已解锁。</li></ul>
+<h2>AI 编程 Agent</h2>
+<p>Collie 不连接任何 AI 服务，也没有任何 AI 账号或密钥。你给 Agent 写的内容，Collie 通过加密的 SSH 连接发到你自己的电脑。你在那台电脑上运行的 Agent 用你自己在该服务的账号处理这些内容，适用该服务商的隐私政策。Collie 的开发者不会收到也不会保存这些内容。</p>
+<p>Collie 在第一次往 Agent 发送内容前会征求你的同意，你可以随时在“设置 › 隐私与同步 › 发给 Agent 的消息”里撤回。</p>
+<p>为了显示用量额度，Collie 会让你的电脑用你已有的登录去查询，传回你设备的只有额度和账户信息，登录凭证不会离开你的电脑。</p>
+<h2>麦克风和语音识别</h2><p>Collie 只在你听写时使用麦克风。语音识别在设备上完成。</p>
+<h2>崩溃报告</h2><p>如果 Collie 崩溃，下次打开时会发送一份崩溃报告：App 版本、机型、iOS 版本、语言设置、崩溃类型和出错的代码位置，外加一个随机的安装编号，只用来统计受影响的设备数。报告里没有任何消息、主机、文件、账号信息，也不关联到你本人。开发者只用它来修复崩溃。</p>
+<h2>分析与追踪</h2><p>Collie 不包含任何分析、广告或追踪。</p>
+<h2>未成年人</h2><p>Collie 并非面向未成年人。</p>
+<h2>你的权利</h2><p>Collie 保存的主机、设置和密钥都在你的设备上（开启同步时还在你自己的 iCloud 中），删除 App 或在 App 里删除主机即可清除。对本政策或崩溃报告有任何问题，或希望查询、删除相关信息，请联系我们。</p>
+<h2>变更</h2><p>本政策的变更会发布在本页，并更新日期。</p>
+<h2>联系方式</h2><p><a href="mailto:collie@estrella.cloud">collie@estrella.cloud</a></p><p class="meta" style="margin-top:40px">© 2026 Estrella Pan</p></main></body></html>
